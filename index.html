@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Birthday Wish Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <nav>
+  <a href="index.html">Home</a>
+  <a href="templates.html">Templates</a>
+  <a href="about.html">About</a>
+  <a href="instructions.html">How to Use</a>
+  <a href="gallery.html">Gallery</a>
+</nav>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">BW</div>
+      <div>
+        <h1>Birthday Wish Generator</h1>
+        <p class="lead">Create heartfelt, funny, sweet, or formal birthday wishes.</p>
+      </div>
+    </header>
+
+  <section class="generator">
+    <h2>Birthday Wish Generator</h2>
+    <p class="note">Choose a category to reveal a birthday message. </p>
+
+    <div class="options">
+        <label>
+            <input type="radio" name="wish" id="heartfelt">
+            Heartfelt
+        </label>
+
+        <label>
+            <input type="radio" name="wish" id="funny">
+            Funny
+        </label>
+
+        <label>
+            <input type="radio" name="wish" id="short">
+            Short & Sweet
+        </label>
+
+        <label>
+            <input type="radio" name="wish" id="formal">
+            Formal
+        </label>
+    </div>
+
+    <div class="wishes">
+
+        <div class="wish heartfelt">
+            Wishing you a birthday filled with love, joy, and meaningful memories. 💖
+        </div>
+
+        <div class="wish funny">
+            Happy Birthday! You're not old… you're just a classic edition! 😂🎂
+        </div>
+
+        <div class="wish short">
+            Happy Birthday! Enjoy your special day! 🎉
+        </div>
+
+        <div class="wish formal">
+            Warmest birthday greetings. May this year bring success and good health.
+        </div>
+
+    </div>
+</section>
+
+
+          <div class="field">
+            <label for="custom">Custom details</label>
+            <textarea id="custom" placeholder="Short memory, inside joke, etc."></textarea>
+          </div>
+
+          <div class="controls">
+            <button id="generate">Generate Wish</button>
+            <button id="another" class="ghost">Another</button>
+            <button id="copy" class="ghost">Copy</button>
+            <button id="download" class="ghost">Download</button>
+          </div>
+        </div>
+
+        <aside>
+          <div class="meta">
+            <div class="small">Preview</div>
+            <div class="badge" id="preview-badge">Ready</div>
+          </div>
+          <div class="result" id="result">Your generated wish will appear here.</div>
+          <div class="side-controls">
+            <button id="shorten" class="ghost">Shorten</button>
+            <button id="lengthen" class="ghost">Lengthen</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <audio autoplay loop>
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+</body>
+</html>
